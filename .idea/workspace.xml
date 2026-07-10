@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="568ac408-338c-4305-8341-1b6799788958" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="3" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4743962226234144" />
+      <entry key="MS500" value="3.622250531642047" />
+      <entry key="S2" value="10.072954257642184" />
+      <entry key="S5" value="16.6469065584846" />
+      <entry key="S10" value="20.83422459925469" />
+      <entry key="S30" value="24.67304050465013" />
+      <entry key="S60" value="26.15533226341464" />
+      <entry key="M2" value="28.788083543173958" />
+      <entry key="M5" value="34.46927363798741" />
+      <entry key="M10" value="40.73178236318044" />
+      <entry key="M15" value="46.132252602428956" />
+      <entry key="M30" value="56.91024471666173" />
+      <entry key="H1" value="66.21765366020037" />
+      <entry key="H2" value="72.4265630857192" />
+      <entry key="H4" value="76.02436166389947" />
+      <entry key="D1" value="79.30943361669598" />
+      <entry key="W1" value="79.90063928890476" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.8299886400952957E-197" />
+      <entry key="S2" value="6.540517295775712E-50" />
+      <entry key="S5" value="2.1195557266504128E-20" />
+      <entry key="S10" value="1.455869405767705E-10" />
+      <entry key="S30" value="5.260666936024713E-4" />
+      <entry key="S60" value="0.02293614382590219" />
+      <entry key="M2" value="0.1514468349814621" />
+      <entry key="M5" value="0.4700067343697916" />
+      <entry key="M10" value="0.6855703715664737" />
+      <entry key="M15" value="0.7775017231627002" />
+      <entry key="M30" value="0.8817605815428017" />
+      <entry key="H1" value="0.9390210761973358" />
+      <entry key="H2" value="0.9690309985740058" />
+      <entry key="H4" value="0.9843937213198816" />
+      <entry key="D1" value="0.9973818768340466" />
+      <entry key="W1" value="0.9996255620559322" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.358717268800495" />
+      <entry key="MS500" value="3.4870119901483823" />
+      <entry key="S2" value="9.988615964691094" />
+      <entry key="S5" value="16.595414410065484" />
+      <entry key="S10" value="20.802748939814037" />
+      <entry key="S30" value="24.661280715194316" />
+      <entry key="S60" value="26.171147694042496" />
+      <entry key="M2" value="28.933797275405485" />
+      <entry key="M5" value="34.93482931317021" />
+      <entry key="M10" value="41.41429398055025" />
+      <entry key="M15" value="46.90740562163326" />
+      <entry key="M30" value="57.79059365389101" />
+      <entry key="H1" value="67.15588123442863" />
+      <entry key="H2" value="73.39516992794748" />
+      <entry key="H4" value="77.00853559405292" />
+      <entry key="D1" value="80.30677770728374" />
+      <entry key="W1" value="80.9002594234962" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3EwvlXjEHpQ0rIo5hhZ9QHKMgCu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.password.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="password" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PDF-password" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/password.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.password" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="568ac408-338c-4305-8341-1b6799788958" name="Changes" comment="" />
+      <created>1781102598071</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781102598071</updated>
+      <workItem from="1781102599139" duration="6217000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PDF_password$password.coverage" NAME="password Coverage Results" MODIFIED="1781105205950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
